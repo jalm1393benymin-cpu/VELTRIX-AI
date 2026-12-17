@@ -31,7 +31,7 @@ VELTRIX AI یک دستیار هوشمند مبتنی بر هوش مصنوعی ا
 
 Benyamin Jalambadani
 
-📌 نسخه
+📌 نسخه 
 
 1.0
 
